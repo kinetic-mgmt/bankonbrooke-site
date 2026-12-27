@@ -1,0 +1,14 @@
+/* The page defaults Brooke's blocks relied on from the old host. Loads before each page's own styles. */
+html { font-size: 12px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: Montserrat, sans-serif; font-size: 12px; line-height: 1.4em; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { margin: 2rem 0; }
+h1 { line-height: .888em; } h2 { line-height: 1.008em; } h3 { line-height: 1.104em; } h4 { line-height: 1.1664em; }
+p { margin: 1rem 0; line-height: 1.4em; }
+button, input, select, textarea { font-family: inherit; font-size: 100%; margin: 0; }
+button, input { line-height: normal; }
+.bob-page a { text-decoration: none; }
+.bob-page .keyholder-cta { display: none !important; }
+.bob-page footer:has(+ .footer-bottom) { padding-bottom: 48px !important; }
+.bob-page footer + .footer-bottom { margin-top: 0 !important; }
+textarea { vertical-align: top; }
+#bobMsgForm select { min-height: 48px; }
